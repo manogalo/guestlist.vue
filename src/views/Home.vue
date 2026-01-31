@@ -56,17 +56,8 @@
             :color="snackbar.color"
             :timeout="snackbar.timeout"
             :top="'top'"
-        > {{ snackbar.text }}
-            <!--<template v-slot:action="{ attrs }">
-                <v-btn
-                    color="white"
-                    text
-                    v-bind="attrs"
-                    @click="openSnackbar = false"
-                >
-                    Fechar
-                </v-btn>
-            </template>-->
+        > 
+            {{ snackbar.text }}
         </v-snackbar>
     </v-form>
     
